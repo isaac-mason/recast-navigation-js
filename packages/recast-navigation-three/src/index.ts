@@ -1,3 +1,3 @@
-export * from './debug';
-export * from './helpers';
-export * from './utils';
+export * from './debug/index.js';
+export * from './helpers/index.js';
+export * from './utils/index.js';

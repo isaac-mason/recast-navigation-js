@@ -43,11 +43,11 @@ import {
   rasterizeTriangles,
   recastConfigDefaults,
 } from '@recast-navigation/core';
-import type { Pretty } from '../types';
+import type { Pretty } from '../types.js';
 import {
   type OffMeshConnectionGeneratorParams,
   getBoundingBox,
-} from './common';
+} from './common.js';
 
 export type SoloNavMeshGeneratorConfig = Pretty<
   Omit<RecastConfig, 'tileSize'> &

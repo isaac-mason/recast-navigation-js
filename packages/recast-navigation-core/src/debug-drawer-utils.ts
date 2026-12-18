@@ -1,6 +1,6 @@
-import type { NavMesh } from './nav-mesh';
-import type { NavMeshQuery } from './nav-mesh-query';
-import { Raw, type RawModule } from './raw';
+import type { NavMesh } from './nav-mesh.js';
+import type { NavMeshQuery } from './nav-mesh-query.js';
+import { Raw, type RawModule } from './raw.js';
 import type {
   RecastCompactHeightfield,
   RecastContourSet,
@@ -9,7 +9,7 @@ import type {
   RecastHeightfieldLayerSet,
   RecastPolyMesh,
   RecastPolyMeshDetail,
-} from './recast';
+} from './recast.js';
 
 export type DebugDrawerPrimitiveType = 'lines' | 'tris' | 'quads' | 'points';
 

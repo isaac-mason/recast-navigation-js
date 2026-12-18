@@ -1,8 +1,8 @@
-import { UnsignedCharArray, UnsignedShortArray } from './arrays';
-import { NavMeshCreateParams, statusSucceed } from './detour';
-import type { NavMesh } from './nav-mesh';
-import { Detour, Raw, type RawModule } from './raw';
-import { type Vector3, vec3 } from './utils';
+import { UnsignedCharArray, UnsignedShortArray } from './arrays.js';
+import { NavMeshCreateParams, statusSucceed } from './detour.js';
+import type { NavMesh } from './nav-mesh.js';
+import { Detour, Raw, type RawModule } from './raw.js';
+import { type Vector3, vec3 } from './utils.js';
 
 export type ObstacleRef = RawModule.dtObstacleRef;
 

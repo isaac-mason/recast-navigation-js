@@ -7,7 +7,7 @@ import {
   generateTiledNavMesh,
 } from '@recast-navigation/generators';
 import type { MeshInstance } from 'playcanvas';
-import { getPositionsAndIndices } from './get-positions-and-indices';
+import { getPositionsAndIndices } from './get-positions-and-indices.js';
 
 export const pcToSoloNavMesh = (
   meshes: MeshInstance[],

@@ -1,4 +1,4 @@
-import { Raw, type RawModule } from './raw';
+import { Raw, type RawModule } from './raw.js';
 
 abstract class BaseArray<
   RawType extends

@@ -1,1 +1,1 @@
-export * from './debug-drawer';
+export * from './debug-drawer.js';

@@ -1,7 +1,7 @@
-import type { NavMesh } from './nav-mesh';
-import { NavMeshQuery, QueryFilter } from './nav-mesh-query';
-import { Raw, type RawModule } from './raw';
-import { type Vector3, vec3 } from './utils';
+import type { NavMesh } from './nav-mesh.js';
+import { NavMeshQuery, QueryFilter } from './nav-mesh-query.js';
+import { Raw, type RawModule } from './raw.js';
+import { type Vector3, vec3 } from './utils.js';
 
 export type CrowdAgentParams = {
   /**

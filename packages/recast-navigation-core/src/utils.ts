@@ -1,4 +1,4 @@
-import { Raw, type RawModule } from './raw';
+import { Raw, type RawModule } from './raw.js';
 
 export type Vector3 = { x: number; y: number; z: number };
 

@@ -1,4 +1,4 @@
-import { Raw } from './raw';
+import { Raw } from './raw.js';
 
 export const getRandomSeed = () => {
   return Raw.Module.FastRand.prototype.getSeed();
