@@ -1,3 +1,3 @@
-export * from './crowd-helper';
-export * from './nav-mesh-helper';
-export * from './tile-cache-helper';
+export * from './crowd-helper.js';
+export * from './nav-mesh-helper.js';
+export * from './tile-cache-helper.js';

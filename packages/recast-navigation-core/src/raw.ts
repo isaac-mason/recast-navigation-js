@@ -2,7 +2,7 @@ import type {
   default as Module,
   default as RawModule,
 } from '@recast-navigation/wasm';
-import type { Pretty } from './types';
+import type { Pretty } from './types.js';
 
 export type { RawModule };
 

@@ -47,8 +47,8 @@ import {
   statusFailed,
   vec3,
 } from '@recast-navigation/core';
-import type { Pretty } from '../types';
-import { dtIlog2, dtNextPow2, getBoundingBox } from './common';
+import type { Pretty } from '../types.js';
+import { dtIlog2, dtNextPow2, getBoundingBox } from './common.js';
 
 type TileCacheRecastConfig = Omit<RecastConfig, 'minRegionArea' | 'maxEdgeLen'>;
 

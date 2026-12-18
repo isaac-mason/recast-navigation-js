@@ -56,13 +56,13 @@ import {
   statusToReadableString,
   vec3,
 } from '@recast-navigation/core';
-import type { Pretty } from '../types';
+import type { Pretty } from '../types.js';
 import {
   type OffMeshConnectionGeneratorParams,
   dtIlog2,
   dtNextPow2,
   getBoundingBox,
-} from './common';
+} from './common.js';
 
 export const buildTiledNavMeshRcConfig = ({
   recastConfig,

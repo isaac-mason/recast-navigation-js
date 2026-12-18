@@ -1,7 +1,7 @@
-import { UnsignedCharArray } from './arrays';
-import { Detour, Raw, type RawModule } from './raw';
-import type { RecastPolyMesh, RecastPolyMeshDetail } from './recast';
-import { type Vector3, type Vector3Tuple, array, vec3 } from './utils';
+import { UnsignedCharArray } from './arrays.js';
+import { Detour, Raw, type RawModule } from './raw.js';
+import type { RecastPolyMesh, RecastPolyMeshDetail } from './recast.js';
+import { type Vector3, type Vector3Tuple, array, vec3 } from './utils.js';
 
 export const statusSucceed = (status: number): boolean => {
   return Raw.Detour.statusSucceed(status);

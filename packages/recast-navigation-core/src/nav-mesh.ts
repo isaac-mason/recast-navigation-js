@@ -1,12 +1,12 @@
-import type { UnsignedCharArray } from './arrays';
+import type { UnsignedCharArray } from './arrays.js';
 import {
   DetourMeshTile,
   DetourOffMeshConnection,
   DetourPoly,
   statusSucceed,
-} from './detour';
-import { Detour, Raw, type RawModule } from './raw';
-import { type Vector3, array, vec3 } from './utils';
+} from './detour.js';
+import { Detour, Raw, type RawModule } from './raw.js';
+import { type Vector3, array, vec3 } from './utils.js';
 
 export class NavMeshGetTilesAtResult {
   raw: RawModule.NavMeshGetTilesAtResult;

@@ -1,8 +1,8 @@
-import { FloatArray, UnsignedCharArray, UnsignedIntArray } from './arrays';
-import { statusSucceed } from './detour';
-import type { NavMesh } from './nav-mesh';
-import { Raw, type RawModule } from './raw';
-import { type Vector3, array, vec3 } from './utils';
+import { FloatArray, UnsignedCharArray, UnsignedIntArray } from './arrays.js';
+import { statusSucceed } from './detour.js';
+import type { NavMesh } from './nav-mesh.js';
+import { Raw, type RawModule } from './raw.js';
+import { type Vector3, array, vec3 } from './utils.js';
 
 export class QueryFilter {
   raw: RawModule.dtQueryFilter;

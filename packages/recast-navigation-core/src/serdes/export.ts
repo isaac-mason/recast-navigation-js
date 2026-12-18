@@ -1,6 +1,6 @@
-import type { NavMesh } from '../nav-mesh';
-import type { TileCache } from '../tile-cache';
-import { Raw } from '../raw';
+import type { NavMesh } from '../nav-mesh.js';
+import type { TileCache } from '../tile-cache.js';
+import { Raw } from '../raw.js';
 
 const exportImpl = (navMesh: NavMesh, tileCache?: TileCache): Uint8Array => {
   const navMeshExport = Raw.NavMeshExporter.exportNavMesh(

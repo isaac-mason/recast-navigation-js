@@ -7,7 +7,7 @@ import {
   generateTiledNavMesh,
 } from '@recast-navigation/generators';
 import type { Mesh } from 'three';
-import { getPositionsAndIndices } from './get-positions-and-indices';
+import { getPositionsAndIndices } from './get-positions-and-indices.js';
 
 export const threeToSoloNavMesh = (
   meshes: Mesh[],

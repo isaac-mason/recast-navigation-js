@@ -1,6 +1,6 @@
-import { NavMesh } from '../nav-mesh';
-import { Raw, type RawModule } from '../raw';
-import { TileCache, type TileCacheMeshProcess } from '../tile-cache';
+import { NavMesh } from '../nav-mesh.js';
+import { Raw, type RawModule } from '../raw.js';
+import { TileCache, type TileCacheMeshProcess } from '../tile-cache.js';
 
 const createNavMeshExport = (data: Uint8Array) => {
   const nDataBytes = data.length * data.BYTES_PER_ELEMENT;
